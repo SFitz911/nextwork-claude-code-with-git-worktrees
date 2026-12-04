@@ -1,0 +1,25 @@
+* 41041e6 (HEAD -> main) Add README with command reference
+*   f18b2ac Merge branch 'worktree-agent-a289e656dd2a2914b' into main: budget category limits and check
+|\  
+| * c4ca0e6 (worktree-agent-a289e656dd2a2914b) Add monthly spending limits per category: budget CATEGORY AMOUNT sets a limit, check lists categories over limit in the latest month
+* |   d3df5ba Merge branch 'worktree-agent-ab6012842105fd639' into main: delete INDEX and indexed list
+|\ \  
+| |/  
+|/|   
+| * 7ccc8b5 (worktree-agent-ab6012842105fd639) Add delete INDEX command and index numbers in list: removes the transaction shown as INDEX (1-based), rejects non-numeric, zero, negative or out-of-range indexes with a clear error
+|/  
+* ec0fbf7 Add feature-builder subagent (isolation: worktree)
+*   b5f9246 Merge branch 'worktree-feat-export' into main
+|\  
+| * ce1513b (worktree-feat-export) Add strict date validation, CSV export and import
+* |   4e5b4fa Merge branch 'worktree-feat-summary' into main
+|\ \  
+| * | 9ab46a8 (worktree-feat-summary) Add monthly summary and income/expense chart commands
+| |/  
+* |   1ee5493 Merge branch 'worktree-feat-categories' into main
+|\ \  
+| |/  
+|/|   
+| * afc2dc0 (worktree-feat-categories) Add spending categories: --category on add, categories report
+|/  
+* 7bc8598 Base budget tracker: add, list, balance

@@ -1,0 +1,13 @@
+<project>                                            41041e6 [main]
+<project>/.claude/worktrees/agent-a289e656dd2a2914b  c4ca0e6 [worktree-agent-a289e656dd2a2914b]
+<project>/.claude/worktrees/agent-ab6012842105fd639  7ccc8b5 [worktree-agent-ab6012842105fd639]
+<project>/.claude/worktrees/feat-categories          afc2dc0 [worktree-feat-categories] locked
+<project>/.claude/worktrees/feat-export              ce1513b [worktree-feat-export] locked
+<project>/.claude/worktrees/feat-summary             9ab46a8 [worktree-feat-summary] locked
+
+* main
++ worktree-agent-a289e656dd2a2914b
++ worktree-agent-ab6012842105fd639
++ worktree-feat-categories
++ worktree-feat-export
++ worktree-feat-summary
